@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-DOSSIER = "donnees/"
+DOSSIER = "data/"
 
 def charger(afficher=False):
 
